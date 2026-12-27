@@ -62,3 +62,4 @@ Set up your saved connection entries before your first real session. Name them p
 Remotepc Consumer is a product name referenced for identification only. Remote desktop protocols and Windows are trademarks of their respective owners. Interface behaviour and available settings may change between releases.
 
 <!-- m:d207ae6f82 -->
+
